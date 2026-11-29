@@ -33,7 +33,7 @@ Sample Smile Dental is a demonstration website built to showcase how a dental cl
 ### About
 ![About](About.png)
 
-### Contact & Appointment
+### Contact
 ![Contact](Contact.png)
 
 ## Built With
