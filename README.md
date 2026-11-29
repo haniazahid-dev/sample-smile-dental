@@ -25,13 +25,16 @@ Sample Smile Dental is a demonstration website built to showcase how a dental cl
 ## Screenshots
 
 ### Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](Home.png)
 
 ### Dental Services
-![Services](screenshots/services.png)
+![Services](Services.png)
 
-### Appointment Booking
-![Appointment](screenshots/appointment.png)
+### About
+![About](About.png)
+
+### Contact & Appointment
+![Contact](Contact.png)
 
 ## Built With
 
