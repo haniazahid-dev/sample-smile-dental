@@ -1,5 +1,3 @@
-# sample-smile-dental
-Professional Dental Clinic Website – Portfolio Demo.
 # Sample Smile Dental – Website Demo
 
 A modern, clean and professional dental clinic website designed to demonstrate a digital presence for a fictional dental practice.
